@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "33.0",
-  "apkUrl": "https://github.com/Krupalx/gymlog-releases/releases/download/v33/Kaizen-v33.apk",
-  "sha256": "b83b5dc36731323182fa542446c606db3816880b41e06fe81d6eba3bf8bb6b88",
-  "notes": "Gym Log is now Kaizen. New bottom bar, a Today line with sleep, calories and phone use (green = better than yesterday), feedback notes, and total volume under your sets."
+  "versionCode": 34,
+  "versionName": "34.0",
+  "apkUrl": "https://github.com/Krupalx/gymlog-releases/releases/download/v34/Kaizen-v34.apk",
+  "sha256": "6109c214a592a0c6225c46dd96e831ada87446e38de706d65f415f754087ee90",
+  "notes": "Kaizen opens faster: no white flash, your home screen appears straight away, and fewer redraws."
 }
