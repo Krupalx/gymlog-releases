@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "32.0",
-  "apkUrl": "https://github.com/Krupalx/gymlog-releases/releases/download/v32/GymLog-v32.apk",
-  "sha256": "b6de6f478a8ac77118ec39732458432416819ac9aa7695df00e4513a7215bcce",
-  "notes": "New fox app icon."
+  "versionCode": 33,
+  "versionName": "33.0",
+  "apkUrl": "https://github.com/Krupalx/gymlog-releases/releases/download/v33/Kaizen-v33.apk",
+  "sha256": "b83b5dc36731323182fa542446c606db3816880b41e06fe81d6eba3bf8bb6b88",
+  "notes": "Gym Log is now Kaizen. New bottom bar, a Today line with sleep, calories and phone use (green = better than yesterday), feedback notes, and total volume under your sets."
 }
